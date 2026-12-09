@@ -11,7 +11,7 @@ type Props = {
 };
 
 export async function ProductGrid({ limit, initial }: Props) {
-  const { detailLabel, priceLabel, products, showMore } = await getContent();
+  const { detailLabel, endedLabel, newLabel, priceLabel, products, showMore } = await getContent();
   const items = limit ? products.slice(0, limit) : products;
   const collapsible = initial !== undefined && items.length > initial;
   return (
@@ -26,18 +26,28 @@ export async function ProductGrid({ limit, initial }: Props) {
             as="li"
             key={p.slug}
             delay={(i % 3) * 90}
-            className={`lift min-w-0 rounded-lg border border-ink/10 bg-card ${collapsible && i >= initial ? "product-extra" : ""}`}
+            className={`min-w-0 rounded-lg border border-ink/10 bg-card ${p.status === "ended" ? "" : "lift"} ${collapsible && i >= initial ? "product-extra" : ""}`}
           >
-            <Link href={`/product/${p.slug}`} className="flex h-full flex-col gap-3 rounded-lg p-6">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={p.image}
-                alt=""
-                width={800}
-                height={800}
-                loading="lazy"
-                className="mx-auto mb-1 aspect-square w-full max-w-72 rounded-md bg-white object-contain"
-              />
+            <ProductCard
+              href={p.status === "ended" ? undefined : `/product/${p.slug}`}
+              ended={p.status === "ended"}
+            >
+              <div className="relative">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={p.image}
+                  alt=""
+                  width={800}
+                  height={800}
+                  loading="lazy"
+                  className={`mx-auto mb-1 aspect-square w-full max-w-72 rounded-md bg-white object-contain ${p.status === "ended" ? "opacity-50 grayscale" : ""}`}
+                />
+                {p.status && (
+                  <span className={`product-badge ${p.status === "new" ? "product-badge-new" : "product-badge-ended"}`}>
+                    【{p.status === "new" ? newLabel : endedLabel}】
+                  </span>
+                )}
+              </div>
               <p className="type-heading text-lg">{p.name}</p>
               {p.price && (
                 <>
@@ -45,12 +55,33 @@ export async function ProductGrid({ limit, initial }: Props) {
                   <p className="font-latin text-2xl font-medium tracking-[0.04em] text-brand">{p.price}</p>
                 </>
               )}
-              <span className="btn-pill btn-pill-brand mt-auto w-full">{detailLabel}</span>
-            </Link>
+              {p.status === "ended" ? (
+                <span className="btn-pill mt-auto w-full cursor-not-allowed opacity-70">{endedLabel}</span>
+              ) : (
+                <span className="btn-pill btn-pill-brand mt-auto w-full">{detailLabel}</span>
+              )}
+            </ProductCard>
           </Reveal>
         ))}
       </ul>
       {collapsible && <ShowMoreButton targetId="product-grid" label={showMore} />}
     </>
+  );
+}
+
+/** A product card: a link, or a plain block once the product is discontinued. */
+function ProductCard({ href, ended, children }: { href?: string; ended: boolean; children: React.ReactNode }) {
+  const cls = "flex h-full flex-col gap-3 rounded-lg p-6";
+  if (!href) {
+    return (
+      <div className={cls} aria-disabled={ended || undefined}>
+        {children}
+      </div>
+    );
+  }
+  return (
+    <Link href={href} className={cls}>
+      {children}
+    </Link>
   );
 }

@@ -21,6 +21,7 @@ const enProducts: Record<string, { name: string; price: string }> = {
   "shark-cartilage": { name: "Shark Cartilage Power Plus", price: "¥19,332 (tax incl.)" },
   "cordyceps": { name: "Cordyceps Premium Class", price: "¥18,252 (tax incl.)" },
   "oyster-maca": { name: "HISANO Oyster Maca Premium", price: "¥17,820 (tax incl.)" },
+  "nattokinase-premium": { name: "HISANO NANO Nattokinase Premium", price: "" },
   "nattokinase": { name: "HISANO NANO Nattokinase", price: "¥19,440 (tax incl.)" },
   "kaicho-enzyme": { name: "HISANO NANO Kaicho Enzyme", price: "¥13,800 (tax incl.)" },
   "liver-extract": { name: "HISANO Liver Extract Sei NANO Premium", price: "¥19,440 (tax incl.)" },
@@ -90,6 +91,8 @@ export const en = {
   priceLabel: "Manufacturer's suggested retail price",
   moreLabel: "See all products",
   showMore: "Show more",
+  newLabel: "New arrival",
+  endedLabel: "Discontinued",
 
   benefits: [
     {

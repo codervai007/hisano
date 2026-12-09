@@ -346,3 +346,22 @@
 .site-header .glass-panel .text-ink-mute {
   color: #5a554e;
 }
+
+/* Product card badges: 新登場 (new) and 販売終了 (discontinued). */
+.product-badge {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 0.25rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #ffffff;
+}
+.product-badge-new {
+  background: #c0392b;
+}
+.product-badge-ended {
+  background: #5a554e;
+}
