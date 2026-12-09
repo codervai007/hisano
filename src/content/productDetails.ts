@@ -22,7 +22,7 @@ export const productDetails: ProductDetail[] = [
   {
     "slug": "nattokinase-premium",
     "name": "HISANO NANOナットウキナーゼ Premium",
-    "price": "",
+    "price": "¥19,440（税込）",
     "image": {
       "src": "/images/nattokinase/box.jpg",
       "w": 697,
