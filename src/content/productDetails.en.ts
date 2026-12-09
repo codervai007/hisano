@@ -13,7 +13,7 @@ export const productDetailsEn: ProductDetail[] = [
       "w": 697,
       "h": 788
     },
-    "summary": "HISANO NANO Nattokinase Premium is a Japanese-made dietary supplement containing nattokinase and lactic acid bacteria, in acid-resistant hard capsules that are easy to take every day.",
+    "summary": "HISANO NANO Nattokinase is proudly made at the AMS Life Science head-office factory. The factory is one of HISANO's main production sites and holds GMP (Good Manufacturing Practices) certification, the standard required for making high-quality products.\n\nGMP sets strict rules for a thorough quality-control process that keeps products safe and of high quality. At the factory, every step from manufacturing to inspection follows these standards closely. We keep our promise on quality and deliver HISANO NANO Nattokinase as a high-quality, reliable product to our customers. We keep to the highest quality standards so that we can deliver products you can use with confidence.",
     "blocks": [
       {
         "k": "img",
@@ -24,10 +24,61 @@ export const productDetailsEn: ProductDetail[] = [
       },
       {
         "k": "img",
+        "src": "/images/nattokinase/4-easy.jpg",
+        "w": 928,
+        "h": 699,
+        "alt": "NANO Nattokinase Premium recommended point: easy every day! Capsules efficiently deliver to the gut the nutrition that is hard to get from everyday meals. Tops up nutrition hard to get from meals; easy-to-swallow capsules; reaches the gut efficiently."
+      },
+      {
+        "k": "h2",
+        "v": "What is nattokinase?"
+      },
+      {
+        "k": "p",
+        "v": "Nattokinase is an enzyme made by natto bacteria that breaks down protein. Natto is made by fermenting soybeans with natto bacteria, and contains nutrients such as polyglutamic acid, protein and vitamins. In the 1980s, Professor Sumi of Kurashiki University of Science and the Arts discovered that a component of natto dissolves blood clots, and named it nattokinase."
+      },
+      {
+        "k": "p",
+        "v": "Nattokinase helps blood clots dissolve more easily and supports blood flow. When blood becomes thick, clots dissolve less easily and blood vessels clog more easily, so nattokinase is thought to help keep blood vessels healthy."
+      },
+      {
+        "k": "p",
+        "v": "Nattokinase is sensitive to heat, so it is recommended to eat natto without heating it. Natto also contains vitamin K2, which helps bone health, but because it promotes clotting, care is needed over when it is taken."
+      },
+      {
+        "k": "img",
         "src": "/images/nattokinase/2-about.jpg",
         "w": 927,
         "h": 696,
         "alt": "What is nattokinase? Nattokinase is an enzyme found in the natto bacteria that give natto its stickiness. Helps prevent blood clots, helps lower blood pressure, helps improve circulation."
+      },
+      {
+        "k": "h2",
+        "v": "The power of nattokinase in natto's stickiness"
+      },
+      {
+        "k": "h3",
+        "v": "Supports prevention of thrombosis"
+      },
+      {
+        "k": "p",
+        "v": "Nattokinase dissolves blood clots and is said to help as an aid against thrombosis such as cerebral infarction and myocardial infarction. Thrombosis is caused when a clot in the blood blocks a blood vessel, and often has no symptoms before it occurs, so everyday prevention is important. As well as dissolving clots directly, nattokinase is expected to activate clot-dissolving enzymes."
+      },
+      {
+        "k": "h3",
+        "v": "Supports prevention of high blood pressure"
+      },
+      {
+        "k": "p",
+        "v": "By helping blood flow, nattokinase is said to be effective in preventing high blood pressure. Continued high blood pressure raises the risk of arteriosclerosis, cerebral haemorrhage and more. Nattokinase helps keep blood pressure normal and supports prevention of diseases related to high blood pressure."
+      },
+      {
+        "k": "h3",
+        "v": "Supports healthy cholesterol levels"
+      },
+      {
+        "k": "p",
+        "v": "Nattokinase is said to lower blood cholesterol and support improvement of dyslipidaemia. Increased cholesterol causes arteriosclerosis, cerebral infarction and myocardial infarction."
       },
       {
         "k": "img",
@@ -37,11 +88,20 @@ export const productDetailsEn: ProductDetail[] = [
         "alt": "NANO Nattokinase recommended point: nattokinase that reaches the gut, beyond natto. Acid-resistant hard capsules carry it all the way to the gut. Nattokinase activity 480,000FU; 1.2 trillion lactic acid bacteria."
       },
       {
-        "k": "img",
-        "src": "/images/nattokinase/4-easy.jpg",
-        "w": 928,
-        "h": 699,
-        "alt": "NANO Nattokinase Premium recommended point: easy every day! Capsules efficiently deliver to the gut the nutrition that is hard to get from everyday meals. Tops up nutrition hard to get from meals; easy-to-swallow capsules; reaches the gut efficiently."
+        "k": "h2",
+        "v": "Loved by people like these"
+      },
+      {
+        "k": "p",
+        "v": "Nattokinase is recommended for people with health concerns such as:"
+      },
+      {
+        "k": "p",
+        "v": "• People with high blood pressure\n• People worried about blood clots\n• People at high risk of myocardial or cerebral infarction\n• People who want to prevent arteriosclerosis\n• People who feel their circulation is poor\n• People who want to boost their immunity\n• People concerned about their cholesterol"
+      },
+      {
+        "k": "p",
+        "v": "For people with these health concerns, adding natto or health foods containing nattokinase may help with managing their health. However, if you are taking medicine or are worried about your health, we recommend consulting a doctor."
       },
       {
         "k": "img",
@@ -49,6 +109,18 @@ export const productDetailsEn: ProductDetail[] = [
         "w": 928,
         "h": 691,
         "alt": "Supporting your daily health habit. NANO Nattokinase Premium key points: nattokinase activity 480,000FU (per bottle), 3 trillion lactic acid bacteria (per bottle), about 80 days at 3 capsules a day. Made in Japan."
+      },
+      {
+        "k": "h2",
+        "v": "A generous size"
+      },
+      {
+        "k": "p",
+        "v": "This product is a large box packed with 240 capsules. To support your everyday health, the guideline is 3 capsules a day. One pack lasts about 80 days, making it a cost-effective product you can use for a long time."
+      },
+      {
+        "k": "p",
+        "v": "Despite its generous contents of 79.92g (333mg × 240 capsules), the compact pack is easy to store and to make part of your daily routine. Enjoy comfortable days with this large pack that firmly supports your everyday health."
       },
       {
         "k": "img",
@@ -59,27 +131,54 @@ export const productDetailsEn: ProductDetail[] = [
       },
       {
         "k": "h2",
+        "v": "Manufacturing you can rely on"
+      },
+      {
+        "k": "p",
+        "v": "NANO Nattokinase is proudly made at the AMS Life Science head-office factory. The factory is one of HISANO's main production sites and holds GMP (Good Manufacturing Practices) certification, the standard required for making high-quality products."
+      },
+      {
+        "k": "p",
+        "v": "This certification is a strict standard set to protect product safety and quality. Every step, from receiving raw materials to manufacturing and shipping, is tightly controlled."
+      },
+      {
+        "k": "p",
+        "v": "Being made in a GMP-certified factory gives you the following assurances:\n• Mistake-proof processes\nWork processes are standardised and staff are thoroughly trained, keeping manufacturing errors to a minimum.\n• A clean, safe environment\nThe factory is kept clean, with thorough hygiene control to prevent foreign matter and contamination.\n• Consistently high quality\nQuality is checked closely from raw materials to the finished product, so we can deliver products you can trust. Because they are made in a GMP-certified factory, we can offer high-quality products you can use with confidence, and recommend them with pride to everyone who values quality and safety."
+      },
+      {
+        "k": "hr"
+      },
+      {
+        "k": "h2",
         "v": "Product description"
       },
       {
+        "k": "h3",
+        "v": "Natto bacteria culture extract (nattokinase)"
+      },
+      {
         "k": "p",
-        "v": "HISANO NANO Nattokinase Premium is a dietary supplement containing nattokinase, an enzyme found in the natto bacteria that give natto its stickiness, together with lactic acid bacteria. Nattokinase is weak against stomach acid, so it is protected in acid-resistant hard capsules made from our own plant-derived material, carrying it all the way to the gut. Even if you dislike the texture or smell of natto, the capsules make it easy to take every day."
+        "v": "• Each bottle contains 480,000FU of nattokinase activity.\n• Nattokinase is an enzyme produced by natto bacteria during fermentation as soybeans become natto, and is rich in the sticky component. HISANO NANO Nattokinase protects nattokinase, which is weak against stomach acid, in acid-resistant hard capsules made from our own plant-derived material.\n• This product uses a standardised ingredient of 20,000FU/g containing products of natto bacteria."
       },
       {
         "k": "h3",
-        "v": "Key points"
+        "v": "HISANO NANO Nattokinase is recommended for"
       },
       {
         "k": "p",
-        "v": "• Nattokinase activity: 480,000FU (per bottle)\n• Lactic acid bacteria: 3 trillion (per bottle)\n• Acid-resistant hard capsules that reach the gut\n• About 80 days at 3 capsules a day (240 capsules)\n• Made in a GMP-certified factory in Japan"
+        "v": "• People who don't like the texture or smell of natto\n• People with irregular lifestyles\n• People who sit for long periods\n• People worried about their health check results"
+      },
+      {
+        "k": "p",
+        "v": "Why people choose HISANO NANO Nattokinase\n• Point 01: Acid-resistant hard capsules that reach the gut\n• Point 02: Capsules make it easy to take, even if you dislike the smell of natto\n• Point 03: Made and quality-controlled in a GMP-certified factory in Japan with strict standards\n• Point 04: A high 480,000FU of nattokinase activity per bottle"
       },
       {
         "k": "h3",
-        "v": "Recommended for"
+        "v": "Product specifications"
       },
       {
         "k": "p",
-        "v": "• People who value a daily health habit\n• People who dislike the texture or smell of natto\n• People whose diet tends to be unbalanced\n• People looking for a supplement that is easy to keep up"
+        "v": "Ingredients: Indigestible dextrin (manufactured in Japan), natto bacteria culture extract powder (dextrin, natto bacteria culture extract), starch, lactic acid bacteria powder (dextrin, lactic acid bacteria (heat-killed)), black pepper extract / gelatin, calcium stearate, fine silicon dioxide, vitamin B1, vitamin B2, vitamin B6, vitamin B12 (contains soybean and gelatin)\nStorage: Avoid high temperature, humidity and direct sunlight; store in a cool, dark place.\nNutrition facts (per 3 capsules, 0.999g): Energy 3.84kcal, protein 0.018g, fat 0.021g, carbohydrate 0.9g, salt equivalent 0.003g\nNatto bacteria culture extract powder (containing nattokinase) 300mg\nContains 6,000FU of nattokinase\nContents: 79.92g (333mg × 240 capsules)"
       },
       {
         "k": "h3",
@@ -87,7 +186,7 @@ export const productDetailsEn: ProductDetail[] = [
       },
       {
         "k": "p",
-        "v": "As a guide, take 3 capsules a day with water or lukewarm water, without chewing."
+        "v": "• As a guide, take 3 capsules a day with water or lukewarm water, without chewing."
       },
       {
         "k": "h3",
@@ -95,19 +194,7 @@ export const productDetailsEn: ProductDetail[] = [
       },
       {
         "k": "p",
-        "v": "• Please check the ingredients, and do not take this product if you have a food allergy.\n• After opening, consume as soon as possible.\n• Keep out of reach of infants and children.\n• If you are pregnant or breastfeeding, receiving medical treatment or taking medicine (especially blood-thinning medicine), consult a doctor before taking.\n• This product is a food and is not intended to diagnose, treat or prevent any disease.\n• Base your diet on staple foods, main dishes and side dishes, and keep your meals balanced."
-      },
-      {
-        "k": "h3",
-        "v": "Product information"
-      },
-      {
-        "k": "p",
-        "v": "Product name: HISANO NANO Nattokinase Premium\nContents: 240 capsules (about 80 days)\nCountry of production: Japan\nManufacturing: GMP-certified factory in Japan\nSeller: VNT Co., Ltd."
-      },
-      {
-        "k": "p",
-        "v": "* Nattokinase activity and lactic acid bacteria counts are values at the time of manufacture."
+        "v": "• Please check the ingredients, and do not take this product if you have a food allergy.\n• After opening, consume as soon as possible.\n• Infants and children should not take this product.\n• If you are taking medicine or receiving medical treatment, consult a doctor before taking.\n• Because of the nature of the ingredients, the appearance and smell may vary slightly.\n• Base your diet on staple foods, main dishes and side dishes, and keep your meals balanced.\n● Maker: HISANO\n● Manufacturer: AFC-HD AMS Life Science Co., Ltd.\n● Country of origin: Japan\n● JAN: 4570005540048\n● Manufacturer's suggested price: ¥19,440 (tax incl.)\n● Advertiser: VNT Co., Ltd. (0120-202-676)"
       }
     ]
   },
