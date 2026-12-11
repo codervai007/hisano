@@ -50,7 +50,7 @@ function BlockView({ block, side }: { block: Block; side: "left" | "right" }) {
 export default async function ProductDetailPage({ params }: Props) {
   const { slug } = await params;
   // Discontinued products have no page; send visitors to the product list.
-  if (slug === "nattokinase") redirect("/product");
+  if (slug === "nattokinase" || slug === "anserine") redirect("/product");
   const { backToProducts, lang, priceLabel } = await getContent();
   const product = await findProduct(slug, lang);
   if (!product) notFound();

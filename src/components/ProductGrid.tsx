@@ -33,15 +33,18 @@ export async function ProductGrid({ limit, initial }: Props) {
               ended={p.status === "ended"}
             >
               <div className="relative">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={p.image}
-                  alt=""
-                  width={800}
-                  height={800}
-                  loading="lazy"
-                  className={`mx-auto mb-1 aspect-square w-full max-w-72 rounded-md bg-white object-contain ${p.status === "ended" ? "opacity-50 grayscale" : ""}`}
-                />
+                <div className="mx-auto mb-1 aspect-square w-full max-w-72 overflow-hidden rounded-md bg-white">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={p.image}
+                    alt=""
+                    width={800}
+                    height={800}
+                    loading="lazy"
+                    style={p.zoom ? { transform: `scale(${p.zoom})` } : undefined}
+                    className={`size-full object-contain ${p.status === "ended" ? "opacity-50 grayscale" : ""}`}
+                  />
+                </div>
                 {p.status && (
                   <span className={`product-badge ${p.status === "new" ? "product-badge-new" : "product-badge-ended"}`}>
                     【{p.status === "new" ? newLabel : endedLabel}】

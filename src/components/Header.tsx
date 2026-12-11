@@ -4,7 +4,6 @@ import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import type { Lang } from "@/lib/lang-shared";
 import { Icon, navIcon } from "./Icon";
-import { LangToggle } from "./LangToggle";
 import { Logo } from "./Logo";
 import { ThemeToggle, type ThemeLabels } from "./ThemeToggle";
 
@@ -15,7 +14,7 @@ type Props = {
   themeLabels: ThemeLabels;
 };
 
-export function Header({ lang, nav, labels, themeLabels }: Props) {
+export function Header({ nav, labels, themeLabels }: Props) {
   const [open, setOpen] = useState(false);
   const close = useCallback(() => setOpen(false), []);
 
@@ -62,7 +61,6 @@ export function Header({ lang, nav, labels, themeLabels }: Props) {
             ))}
           </nav>
           <div className="flex shrink-0 items-center justify-end gap-x-2 md:gap-x-4">
-            <LangToggle lang={lang} label={labels.lang} />
             <ThemeToggle labels={themeLabels} />
             <button
               type="button"

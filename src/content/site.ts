@@ -88,16 +88,18 @@ type Product = {
   image: string;
   price: string;
   status?: "new" | "ended";
+  /** Enlarges a photo whose box has extra white margin, so it matches the others. */
+  zoom?: number;
 };
 
 export const products: Product[] = [
   { name: "HISANO NANOナットウキナーゼ Premium", slug: "nattokinase-premium", image: "/images/nattokinase/box.jpg", price: "¥19,440（税込）", status: "new" },
-  { name: "HISANO PREMIUM NMN 36000", slug: "nmn-36000", image: `${DESIGN}/s-620x700_v-fs_webp_e0106074-144f-46b6-abb7-b435fe952ff1.webp`, price: "¥49,680（税込）" },
+  { name: "HISANO PREMIUM NMN 36000", slug: "nmn-36000", image: `${DESIGN}/s-620x700_v-fs_webp_e0106074-144f-46b6-abb7-b435fe952ff1.webp`, price: "¥49,680（税込）", zoom: 1.22 },
   { name: "沖縄フコイダンプレミアム", slug: "okinawa-fucoidan", image: `${DESIGN}/s-800x800_v-fs_webp_2047faf5-a582-42dc-933e-3cb0e265b5ae_small.webp`, price: "¥22,680（税込）" },
   { name: "フコイダンプレミアム", slug: "fucoidan", image: `${CMS}/s-800x800_v-fs_webp_c0ec29b5-237b-4ef0-976b-bf3c341eb975_small.webp`, price: "¥38,000（税込）" },
   { name: "Hisanoイチョウ SQ DHA オメガ3-6-9プレミアム", slug: "ginkgo-dha", image: `${CMS}/s-813x800_v-fs_webp_f46d4443-4ecb-4e43-90fa-784d7be90fcb.webp`, price: "¥19,440（税込）" },
   { name: "HISANO ビフィズス菌プレミアム+", slug: "bifidus", image: `${CMS}/s-813x800_v-fs_webp_8237735e-05e6-4778-b3ce-3d07f66c5d30.webp`, price: "¥5,940（税込）" },
-  { name: "HISANO アンセリンプレミアム+", slug: "anserine", image: `${CMS}/s-813x800_v-fs_webp_1f7c6843-ce31-42e7-acc3-faa810ef9604.webp`, price: "¥16,740（税込）" },
+  { name: "HISANO アンセリンプレミアム+", slug: "anserine", image: `${CMS}/s-813x800_v-fs_webp_1f7c6843-ce31-42e7-acc3-faa810ef9604.webp`, price: "¥16,740（税込）", status: "ended" },
   { name: "サメ軟骨パワープラス", slug: "shark-cartilage", image: `${DESIGN}/s-813x800_v-fs_webp_2eccf9c2-9dc8-48a9-b520-1f4a2f3368d3.webp`, price: "¥19,332（税込）" },
   { name: "冬虫夏草プレミアムクラス", slug: "cordyceps", image: `${DESIGN}/s-813x800_v-fs_webp_9178d1a6-1e78-44a6-856b-081377089f9f.webp`, price: "¥18,252（税込）" },
   { name: "Hisano 牡蠣マカ プレミアム", slug: "oyster-maca", image: "https://storage.googleapis.com/studio-cms-assets/projects/RQqJl8e3Wg/s-813x800_v-fs_webp_abaf0199-fead-4cdc-a756-d1398196a8f0_small.webp", price: "¥17,820（税込）" },
